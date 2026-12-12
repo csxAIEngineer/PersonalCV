@@ -16,7 +16,7 @@ window.RESUME = {
   ],
   location: "广州 · 中国",
   email: "csx_ai_engineer@163.com",
-  phone: "13415554442",
+  phone: "",   // 公开站点不暴露个人电话；如需可填
   bio: "AI 视频生成师 / AI Agent 研究者。一边做个人 AI 短片创作，一边搭建多智能体视频生成系统：把视频创作拆解为可自动写稿、审查、修复的 Agent 流水线，聊天进、成片出。研究长视频生成的叙事一致性（StoryAgent，拟投 CVPR）。兼具全栈工程与区块链架构背景，能把创意落地为可交付的产品。",
   bioShort: "把想象力渲染成现实。",
 
