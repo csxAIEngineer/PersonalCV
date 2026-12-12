@@ -1,0 +1,16 @@
+# 视频托管在阿里 OSS，不进 git 仓库（仓库只放静态页 + 封面）
+assets/videos/*.mp4
+assets/videos/*.webm
+assets/videos/*.mov
+
+# 本地预览服务器产生的临时物 / 依赖
+node_modules/
+/tmp/
+*.log
+
+# 凭证：绝不提交
+.env
+.env.*
+
+# 系统文件
+.DS_Store

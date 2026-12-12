@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CSX — AI 视频生成师 · 作品集</title>
+  <meta name="description" content="AI 视频生成师个人作品集与简历：AI 短片 / 商业广告 / 音乐 MV / 实验影像。" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎬</text></svg>" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Noto+Sans+SC:wght@300;400;500;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- 顶部滚动进度 -->
+  <div class="scroll-progress" aria-hidden="true"><i id="scrollBar"></i></div>
+
+  <!-- 导航 -->
+  <header class="nav" id="nav">
+    <nav class="nav-links" id="navLinks">
+      <a href="#works"><em>01</em>作品集</a>
+      <a href="#resume"><em>02</em>简历</a>
+      <a href="#contact"><em>03</em>联系</a>
+    </nav>
+    <a href="#contact" class="nav-cta">开始合作 ↗</a>
+    <button class="nav-burger" id="navBurger" aria-label="菜单"><span></span><span></span></button>
+  </header>
+
+  <main id="top">
+
+    <!-- ============ HERO ============ -->
+    <section class="hero" id="hero">
+      <div class="hero-inner">
+        <div class="hero-media reveal">
+          <div class="showreel" id="showreelBox">
+            <video id="showreelVideo" controls playsinline preload="metadata"></video>
+            <div class="showreel-ph" id="showreelPh">
+              <span class="ph-play">▶</span>
+              <span class="ph-label">SHOWREEL · <span id="phYear">2026</span></span>
+              <span class="ph-hint">最新作品</span>
+            </div>
+          </div>
+          <p class="hero-media-cap"><span id="heroLocation">上海 · 中国</span> · 最新作品 · 点击播放</p>
+        </div>
+
+        <div class="hero-foot reveal">
+          <div class="hero-actions">
+            <a href="#works" class="btn btn-primary">观看作品 <span class="btn-arrow">↓</span></a>
+            <a href="#resume" class="btn btn-ghost">查看简历</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 工具条 ============ -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee-track" id="marqueeTrack"><!-- JS 渲染 --></div>
+    </div>
+
+    <!-- ============ 作品集 ============ -->
+    <section class="section works" id="works">
+      <div class="section-head reveal">
+        <div class="section-head-l">
+          <span class="section-index">01</span>
+          <h2 class="section-title">作品集</h2>
+          <span class="section-en">SELECTED WORKS</span>
+        </div>
+        <span class="works-count" id="worksCount"></span>
+      </div>
+
+      <div class="works-filters reveal" id="worksFilters"><!-- JS 渲染 --></div>
+      <div class="works-grid" id="worksGrid"><!-- JS 渲染 --></div>
+
+      <p class="works-note reveal">作品集持续更新 · 最新创作优先展示</p>
+    </section>
+
+    <!-- ============ 简历 ============ -->
+    <section class="section resume" id="resume">
+      <div class="section-head reveal">
+        <div class="section-head-l">
+          <span class="section-index">02</span>
+          <h2 class="section-title">简历</h2>
+          <span class="section-en">THE RESUME</span>
+        </div>
+        <a class="pdf-btn" id="pdfBtn" href="assets/resume.pdf" download hidden>⬇ 下载 PDF</a>
+      </div>
+
+      <div class="resume-grid">
+        <div class="resume-left">
+          <div class="panel reveal">
+            <h3 class="panel-title">关于我</h3>
+            <p class="bio" id="resumeBio"></p>
+            <div class="bio-meta" id="resumeMeta"></div>
+          </div>
+
+          <div class="panel reveal">
+            <h3 class="panel-title">核心能力</h3>
+            <div class="skills" id="skillsList"><!-- JS 渲染 --></div>
+          </div>
+
+          <div class="panel reveal">
+            <h3 class="panel-title">工具</h3>
+            <div class="tool-chips" id="toolChips"><!-- JS 渲染 --></div>
+          </div>
+
+          <div class="panel reveal" id="awardsPanel" hidden>
+            <h3 class="panel-title">高光时刻</h3>
+            <ul class="awards" id="awardsList"></ul>
+          </div>
+        </div>
+
+        <div class="resume-right">
+          <div class="panel reveal">
+            <h3 class="panel-title">经历</h3>
+            <div class="timeline" id="timeline"><!-- JS 渲染 --></div>
+          </div>
+          <div class="panel reveal">
+            <h3 class="panel-title">教育背景</h3>
+            <div class="edu" id="eduList"><!-- JS 渲染 --></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 联系 ============ -->
+    <section class="section contact" id="contact">
+      <div class="contact-inner reveal">
+        <p class="contact-kicker">03 / CONTACT · 档期开放中</p>
+        <h2 class="contact-title">让我们生成<br /><span class="grad">下一支爆款</span></h2>
+        <p class="contact-sub">品牌广告 · AI 短片 · MV · 视觉实验 — 从一个想法开始。</p>
+        <a class="contact-mail" id="contactMail" href="#" hidden>
+          <span id="contactMailText"></span> <span class="mail-arrow">↗</span>
+        </a>
+        <div class="socials" id="socials"><!-- JS 渲染 --></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <span id="footerName">© 2026 CSX</span>
+    <span class="footer-mid">DESIGNED &amp; GENERATED WITH AI</span>
+    <a href="#top">回到顶部 ↑</a>
+  </footer>
+
+  <!-- ============ 作品弹窗 ============ -->
+  <div class="modal" id="workModal" aria-hidden="true" role="dialog" aria-modal="true">
+    <div class="modal-backdrop" data-close></div>
+    <div class="modal-box">
+      <button class="modal-close" data-close aria-label="关闭">✕</button>
+      <div class="modal-media" id="modalMedia"></div>
+      <div class="modal-info">
+        <div class="modal-head">
+          <h3 id="modalTitle"></h3>
+          <span class="modal-en" id="modalEn"></span>
+        </div>
+        <div class="modal-meta" id="modalMeta"></div>
+        <p class="modal-desc" id="modalDesc"></p>
+        <div class="modal-tags" id="modalTags"></div>
+        <a class="btn btn-primary modal-link" id="modalLink" href="#" target="_blank" rel="noopener" hidden>在线观看 ↗</a>
+      </div>
+    </div>
+  </div>
+
+  <script src="data/resume.js"></script>
+  <script src="data/works.js"></script>
+  <script src="js/fx.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
