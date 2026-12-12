@@ -81,13 +81,22 @@ node serve.js
 
 ---
 
-## 🌐 部署到 GitHub Pages（免费）
+## 🌐 部署架构（已上线 · 不租服务器）
 
-1. 把整个文件夹推到一个 GitHub 仓库（仓库名随意，例如 `PersonalCV`）。
-2. 仓库 **Settings → Pages**，Source 选 `Deploy from a branch`，分支选 `main`、目录选 `/ (root)`，保存。
-3. 一分钟后访问 `https://<你的用户名>.github.io/PersonalCV/`。
+- **静态页**：GitHub Pages（免费），仓库 `csxAIEngineer/PersonalCV`，分支 `main` 根目录。
+  线上地址：**https://csxaiengineer.github.io/PersonalCV/**
+- **视频**：阿里 OSS（bucket `aivdieo` · 北京），对象**私有**，通过 **10 年预签名 GET URL** 公开播放（bucket 不开公开 ACL）。预签名只授予读权限，不泄露 AK/SK。
+- **封面**：随仓库（`assets/posters/`）。
+- **凭证/大文件**：`.env`（AK/SK）与 `*.mp4` 已 gitignore，**不进 git / 不上 Pages**。
 
-> 之后每次更新：改 `data/*.js`、丢素材 → `git push`，网站自动更新。
+> 更新流程：改 `data/*.js` → `git push` → Pages 自动更新。
+> 新增视频：上传 OSS `videos/xxx.mp4`（私有）→ 生成预签名 URL 填进 `data/works.js` 的 `video` → push。
+> 预签名 10 年后到期需重签；重传同 key 不影响已签 URL。
+
+### 隐私约定
+- 公开署名为别名 **CSX**，不含真实姓名；个人电话不公开。
+- commit 作者用 `CSX <…@users.noreply.github.com>`，真实姓名/私人邮箱不进 git 历史。
+- 若要把仓库改回 **private**：GitHub Pages 免费版不支持 private 仓库，需改用 Cloudflare Pages / Netlify / Vercel（免费、拉取 private 仓库）托管静态页。
 
 ---
 
