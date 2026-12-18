@@ -31,6 +31,20 @@ window.WORK_CATEGORIES = ["全部", "AI 短片"];
 
 window.WORKS = [
   {
+    title: "瓷器",
+    titleEn: "CI QI",
+    category: "AI 短片",
+    year: "2026",
+    client: "个人创作",
+    duration: "03:00",
+    tags: [],
+    description: "窑火淬炼：白瓷杯在砖窑烈焰中烧制，火光与瓷影交织，呈现瓷器浴火而成的工艺之美。",
+    video: "https://aivdieo.oss-cn-beijing.aliyuncs.com/videos/ciqi.mp4?OSSAccessKeyId=LTAI5t9PC1n6HRVsyX6yfyyN&Expires=2112922000&Signature=qSnEK84%2BDZ%2B60eQmv9eMceLi5YM%3D",
+    poster: "assets/posters/ciqi.jpg",
+    link: "",
+    featured: true
+  },
+  {
     title: "雨夜对决",
     titleEn: "YU YE DUI JUE",
     category: "AI 短片",
