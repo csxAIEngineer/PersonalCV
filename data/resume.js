@@ -94,6 +94,6 @@ window.RESUME = {
   socials: [],   // GitHub 用户名含真实姓名拼音，暂不公开；如需可换不含姓名的链接
 
   /* ---------- 文件路径 ---------- */
-  showreel: "https://aivdieo.oss-cn-beijing.aliyuncs.com/videos/yuye-duijue.mp4?OSSAccessKeyId=LTAI5t9PC1n6HRVsyX6yfyyN&Expires=2112415996&Signature=8weS65Rs8SQSoQD7VA0Yx5fiGpI%3D",  // 首页开场画框（OSS 预签名）
+  showreel: "https://aivdieo.oss-cn-beijing.aliyuncs.com/videos/ciqi.mp4?OSSAccessKeyId=LTAI5t9PC1n6HRVsyX6yfyyN&Expires=2112924005&Signature=W7rl4i1%2Fb4gsuU62tb3UWjPcpsE%3D",  // 首页开场画框（OSS 预签名）
   resumePdf: ""           // 原件含真实姓名+私人电话，不公开下载；留空隐藏按钮。如需公开可换脱敏版 PDF
 };

@@ -38,7 +38,7 @@ window.WORKS = [
     client: "个人创作",
     duration: "03:00",
     tags: [],
-    description: "窑火淬炼：白瓷杯在砖窑烈焰中烧制，火光与瓷影交织，呈现瓷器浴火而成的工艺之美。",
+    description: "国风动画短片：老匠人掌心捧起的白瓷杯里，住着一位小小的瓷灵。窑火、釉彩与匠心之间，一段关于器物有灵的温柔想象。",
     video: "https://aivdieo.oss-cn-beijing.aliyuncs.com/videos/ciqi.mp4?OSSAccessKeyId=LTAI5t9PC1n6HRVsyX6yfyyN&Expires=2112922000&Signature=qSnEK84%2BDZ%2B60eQmv9eMceLi5YM%3D",
     poster: "assets/posters/ciqi.jpg",
     link: "",
@@ -56,7 +56,7 @@ window.WORKS = [
     video: "https://aivdieo.oss-cn-beijing.aliyuncs.com/videos/yuye-duijue.mp4?OSSAccessKeyId=LTAI5t9PC1n6HRVsyX6yfyyN&Expires=2112415996&Signature=8weS65Rs8SQSoQD7VA0Yx5fiGpI%3D",
     poster: "assets/posters/yuye-duijue.jpg",
     link: "",
-    featured: true
+    featured: false
   },
   {
     title: "绿肥红瘦 · 半生漱玉",
